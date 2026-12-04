@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-03T07:34:35.637185-05:00",
-  "window_start": "2026-12-03",
-  "window_end": "2027-01-17",
-  "event_count": 57,
+  "generated_at": "2026-12-04T14:01:37.909216-05:00",
+  "window_start": "2026-12-04",
+  "window_end": "2027-01-18",
+  "event_count": 53,
   "source_counts": {
     "library": 0,
-    "tcmu": 39,
-    "upcountry_history_museum": 3,
-    "city_of_greenville": 9,
-    "littles_weekly_supplemental": 1,
+    "tcmu": 36,
+    "upcountry_history_museum": 2,
+    "city_of_greenville": 8,
+    "littles_weekly_supplemental": 0,
     "greenville_county_museum_of_art": 0,
-    "kidding_around_supplemental": 7,
+    "kidding_around_supplemental": 8,
     "m_judson": 1,
-    "greenville_zoo": 1,
+    "greenville_zoo": 2,
     "sc_children_theatre": 4,
     "downtown_greenville": 1,
     "hughes_main_supplemental": 0
   },
   "warnings": [
-    "Greenville County Museum of Art fetch failed: <urlopen error timed out>"
+    "Greenville County Museum of Art fetch failed: <urlopen error [Errno 104] Connection reset by peer>"
   ]
 }
