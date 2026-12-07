@@ -26,24 +26,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ec1e610e3a3f7cda91fd194e@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
-DTSTART;TZID=America/New_York:20261206T140000
-DTEND;TZID=America/New_York:20261206T150000
-SUMMARY:[3+] Doggie on My Doorstep at SC Children's Theatre
-LOCATION:South Carolina Children's Theatre\, 153 Augusta Street\, Greenvill
- e\, SC\, United States
-DESCRIPTION:When a mischievous stray dog shows up on a grumpy old man's doo
- rstep\, mayhem ensues! This 60-minute holiday comedy is packed with puppet
- ry and physical comedy\, and yes\, there's a snowball fight. Performed on 
- the Younts Stage. Source: South Carolina Children's Theatre. Check the lin
- ked organizer page before leaving.
-URL:https://kiddingaroundgreenville.com/events/doggie-on-my-doorstep-at-sc-
- childrens-theatre-5
-END:VEVENT
-BEGIN:VEVENT
 UID:ecb0065690f20a82dccda9d1@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261208T180000
 DTEND;TZID=America/New_York:20261208T190000
 SUMMARY:[3+] Milk &\\\; Cookies Story Time with Santa at SC Children's Thea
@@ -60,7 +44,7 @@ URL:https://kiddingaroundgreenville.com/events/milk-cookies-story-time-with
 END:VEVENT
 BEGIN:VEVENT
 UID:b2fc5e54f9367cf4f8c1be94@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261209T100000
 DTEND;TZID=America/New_York:20261209T110000
 SUMMARY:[2+] TCMU Tots
@@ -74,7 +58,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:9bd447c2f5a409a44f9f8fd4@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261209T103000
 DTEND;TZID=America/New_York:20261209T104500
 SUMMARY:Storytime on the Steps
@@ -94,7 +78,7 @@ URL:https://kiddingaroundgreenville.com/events/storytime-on-the-steps-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:02d9b8da69abcd95c9cbfc7d@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261209T113000
 DTEND;TZID=America/New_York:20261209T120000
 SUMMARY:Story Time & More
@@ -108,7 +92,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:ad1fcdb334954f650477ff21@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261209T180000
 DTEND;TZID=America/New_York:20261209T190000
 SUMMARY:[3+] Milk &\\\; Cookies Story Time with Santa at SC Children's Thea
@@ -125,7 +109,7 @@ URL:https://kiddingaroundgreenville.com/events/milk-cookies-story-time-with
 END:VEVENT
 BEGIN:VEVENT
 UID:c73f341c56fc864ed9266fe5@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261210T100000
 DTEND;TZID=America/New_York:20261210T110000
 SUMMARY:[2+] TCMU Tots
@@ -139,7 +123,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:1042a8f3872f6621faf423ab@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART:20261210T150000Z
 DTEND:20261210T154500Z
 SUMMARY:[2+] Zoo Tots: Ready\, Set\, Migrate!
@@ -152,7 +136,7 @@ URL:https://www.greenvillezoo.com/zoo-tots-2-to-4
 END:VEVENT
 BEGIN:VEVENT
 UID:e23668733fbbd928f2d1c8e9@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART:20261210T160000Z
 DTEND:20261210T164500Z
 SUMMARY:[2+] Zoo Tots: Ready\, Set\, Migrate!
@@ -165,7 +149,7 @@ URL:https://www.greenvillezoo.com/zoo-tots-2-to-4
 END:VEVENT
 BEGIN:VEVENT
 UID:62d80dd5ea6e55d55c5da850@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261210T113000
 DTEND;TZID=America/New_York:20261210T120000
 SUMMARY:Story Time & More
@@ -179,7 +163,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:dc1faedd740f98e181e42179@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261211T100000
 DTEND;TZID=America/New_York:20261211T110000
 SUMMARY:[2+] TCMU Tots
@@ -193,7 +177,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:dabf7399f75baaa58a85ccad@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART:20261211T150000Z
 DTEND:20261211T154500Z
 SUMMARY:[2+] Zoo Tots: Ready\, Set\, Migrate!
@@ -206,7 +190,7 @@ URL:https://www.greenvillezoo.com/zoo-tots-2-to-4
 END:VEVENT
 BEGIN:VEVENT
 UID:f3be43acc33522cb11e0567f@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART:20261211T160000Z
 DTEND:20261211T164500Z
 SUMMARY:[2+] Zoo Tots: Ready\, Set\, Migrate!
@@ -219,7 +203,7 @@ URL:https://www.greenvillezoo.com/zoo-tots-2-to-4
 END:VEVENT
 BEGIN:VEVENT
 UID:37b4ecbfc73f6b28d4bedda7@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261211T113000
 DTEND;TZID=America/New_York:20261211T120000
 SUMMARY:Story Time & More
@@ -233,7 +217,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:33acafa441edeca012e8f5e0@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261211T160000
 DTEND;TZID=America/New_York:20261211T200000
 SUMMARY:Holidays at the Zoo
@@ -256,8 +240,36 @@ DESCRIPTION:The Greenville Zoo's holiday lights event returns for its 6th y
 URL:https://kiddingaroundgreenville.com/events/holidays-at-the-zoo
 END:VEVENT
 BEGIN:VEVENT
+UID:b1ec6aa91c18a5db84efdbb7@greenville-kid-calendar
+DTSTAMP:20261207T234839Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:[3+] Rudolph the Red-Nosed Reindeer- South Carolina Children's Thea
+ tre
+LOCATION:South Carolina Children's Theatre\, 153 Augusta Street\, Greenvill
+ e\, SC\, United States
+DESCRIPTION:The holiday classic soars off the screen in this musical adapta
+ tion of the beloved TV special! Filled with hits like “Rudolph the Red-N
+ osed Reindeer” and “A Holly Jolly Christmas\,” the show features fav
+ orites including Santa and Mrs. Claus\, Hermey the Elf\, Bumble the Abomin
+ able Snow Monster\, Clarice\, Yukon Cornelius and\, of course\, Rudolph. R
+ un time is about 60 minutes with no intermission. Performed on the Bell St
+ age. Performance dates & times: Fri\, Nov 20 at 7:30 PM Sat\, Nov 21 at 2:
+ 00 PM & 6:00 PM Sun\, Nov 22 at 2:00 PM & 6:00 PM (Pay What You Can\; on s
+ ale 11/12/26) Fri\, Nov 27 at 2:00 PM & 7:00 PM Sat\, Nov 28 at 2:00 PM Su
+ n\, Nov 29 at 2:00 PM Fri\, Dec 4 at 7:00 PM Sat\, Dec 5 at 2:00 PM Sun\, 
+ Dec 6 at 2:00 PM Fri\, Dec 11 at 7:00 PM Sat\, Dec 12 at 2:00 PM Sun\, Dec
+  13 at 2:00 PM Fri\, Dec 18 at 7:00 PM Sat\, Dec 19 at 2:00 PM Sun\, Dec 2
+ 0 at 2:00 PM 🎟️ Cost: $25 per ticket 📍 Location: South Carolina Ch
+ ildren's Theatre (Bell Stage)\, 153 Augusta Street\, Greenville\, SC 29601
+  👉 Read more 🧒 Ages: All ages Source: South Carolina Children's Thea
+ tre. Check the linked organizer page before leaving.
+URL:https://kiddingaroundgreenville.com/events/rudolph-the-red-nosed-reinde
+ er-south-carolina-childrens-theatre-10
+END:VEVENT
+BEGIN:VEVENT
 UID:46d4050ad331c337eb6c4fb6@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART:20261212T140000Z
 DTEND:20261212T180000Z
 SUMMARY:TD Saturday Market Holiday Edition
@@ -271,7 +283,7 @@ URL:https://www.saturdaymarketlive.com/holiday-edition
 END:VEVENT
 BEGIN:VEVENT
 UID:f41e937292c418fe63598067@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T110000
 SUMMARY:[2+] TCMU Tots
@@ -285,7 +297,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:5ec30d85dc6220281bed6e7d@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART:20261212T153000Z
 DTEND:20261212T161500Z
 SUMMARY:[2+] Zoo Tots: Ready\, Set\, Migrate!
@@ -297,8 +309,40 @@ DESCRIPTION:Get your passport ready! Join us on a journey around the world
 URL:https://www.greenvillezoo.com/zoo-tots-2-to-4
 END:VEVENT
 BEGIN:VEVENT
+UID:be555bfc5154446ff9cbcf45@greenville-kid-calendar
+DTSTAMP:20261207T234839Z
+DTSTART;TZID=America/New_York:20261212T103000
+DTEND;TZID=America/New_York:20261212T113000
+SUMMARY:[3+] Doggie on My Doorstep at SC Children's Theatre
+LOCATION:South Carolina Children's Theatre\, 153 Augusta Street\, Greenvill
+ e\, SC\, United States
+DESCRIPTION:When a mischievous stray dog shows up on a grumpy old man's doo
+ rstep\, mayhem ensues! This 60-minute holiday comedy is packed with puppet
+ ry and physical comedy\, and yes\, there's a snowball fight. Performed on 
+ the Younts Stage. Source: South Carolina Children's Theatre. Check the lin
+ ked organizer page before leaving.
+URL:https://kiddingaroundgreenville.com/events/doggie-on-my-doorstep-at-sc-
+ childrens-theatre-7
+END:VEVENT
+BEGIN:VEVENT
+UID:6f2ec397474db4d0bbe31170@greenville-kid-calendar
+DTSTAMP:20261207T234839Z
+DTSTART;TZID=America/New_York:20261212T140000
+DTEND;TZID=America/New_York:20261212T150000
+SUMMARY:[3+] Doggie on My Doorstep at SC Children's Theatre
+LOCATION:South Carolina Children's Theatre\, 153 Augusta Street\, Greenvill
+ e\, SC\, United States
+DESCRIPTION:When a mischievous stray dog shows up on a grumpy old man's doo
+ rstep\, mayhem ensues! This 60-minute holiday comedy is packed with puppet
+ ry and physical comedy\, and yes\, there's a snowball fight. Performed on 
+ the Younts Stage. Source: South Carolina Children's Theatre. Check the lin
+ ked organizer page before leaving.
+URL:https://kiddingaroundgreenville.com/events/doggie-on-my-doorstep-at-sc-
+ childrens-theatre-8
+END:VEVENT
+BEGIN:VEVENT
 UID:c8ab954b41f210d6b8122da6@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261212T160000
 DTEND;TZID=America/New_York:20261212T200000
 SUMMARY:Holidays at the Zoo
@@ -321,8 +365,37 @@ DESCRIPTION:The Greenville Zoo's holiday lights event returns for its 6th y
 URL:https://kiddingaroundgreenville.com/events/holidays-at-the-zoo-2
 END:VEVENT
 BEGIN:VEVENT
+UID:aa0ad0b3976f7d841053a528@greenville-kid-calendar
+DTSTAMP:20261207T234839Z
+DTSTART;TZID=America/New_York:20261212T160000
+DTEND;TZID=America/New_York:20261212T180000
+SUMMARY:Santa at the Greenville Christmas Market
+LOCATION:Grand Bohemian Lodge Greenville\, 44 E Camperdown Way\, Greenville
+ \, SC 29601
+DESCRIPTION:Photos with Santa at the market\, 4 to 6pm on December 5 and De
+ cember 12. A price is not posted. Source: Littles Weekly. Check the linked
+  organizer page before leaving.
+URL:https://www.greenvillechristmasmarket.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:2a41426a90042daddf5fcbd1@greenville-kid-calendar
+DTSTAMP:20261207T234839Z
+DTSTART;TZID=America/New_York:20261213T140000
+DTEND;TZID=America/New_York:20261213T150000
+SUMMARY:[3+] Doggie on My Doorstep at SC Children's Theatre
+LOCATION:South Carolina Children's Theatre\, 153 Augusta Street\, Greenvill
+ e\, SC\, United States
+DESCRIPTION:When a mischievous stray dog shows up on a grumpy old man's doo
+ rstep\, mayhem ensues! This 60-minute holiday comedy is packed with puppet
+ ry and physical comedy\, and yes\, there's a snowball fight. Performed on 
+ the Younts Stage. Source: South Carolina Children's Theatre. Check the lin
+ ked organizer page before leaving.
+URL:https://kiddingaroundgreenville.com/events/doggie-on-my-doorstep-at-sc-
+ childrens-theatre-9
+END:VEVENT
+BEGIN:VEVENT
 UID:79f14971298e473f7ec6bdae@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261213T160000
 DTEND;TZID=America/New_York:20261213T200000
 SUMMARY:Holidays at the Zoo
@@ -346,7 +419,7 @@ URL:https://kiddingaroundgreenville.com/events/holidays-at-the-zoo-3
 END:VEVENT
 BEGIN:VEVENT
 UID:bec7736f9f8b0ae753995240@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261215T100000
 DTEND;TZID=America/New_York:20261215T110000
 SUMMARY:Therapy Dogs at TCMU
@@ -360,7 +433,7 @@ URL:https://tcmupstate.org/event/therapy-dogs-at-tcmu-7/2026-12-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:d4911ede46794a0f66a3435d@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261215T100000
 DTEND;TZID=America/New_York:20261215T110000
 SUMMARY:[2+] TCMU Tots
@@ -374,7 +447,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:48f0b31ef79bfac3237bb363@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261216T100000
 DTEND;TZID=America/New_York:20261216T110000
 SUMMARY:[2+] TCMU Tots
@@ -388,7 +461,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:b1c45cab8ac1ded99d60f7f8@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261216T113000
 DTEND;TZID=America/New_York:20261216T120000
 SUMMARY:Story Time & More
@@ -402,7 +475,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:f3455a1b41eb05cb30afccbe@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261217T100000
 DTEND;TZID=America/New_York:20261217T110000
 SUMMARY:[2+] TCMU Tots
@@ -416,7 +489,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:4cfb66da1745cde68350b4c2@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261217T103000
 DTEND;TZID=America/New_York:20261217T110000
 SUMMARY:Music with Mr. Fox
@@ -429,7 +502,7 @@ URL:https://tcmupstate.org/event/music-with-mr-fox-2/2026-12-17/1/
 END:VEVENT
 BEGIN:VEVENT
 UID:2a35dfde4984103c84bad68e@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261217T113000
 DTEND;TZID=America/New_York:20261217T120000
 SUMMARY:Music with Mr. Fox
@@ -442,7 +515,7 @@ URL:https://tcmupstate.org/event/music-with-mr-fox-2/2026-12-17/2/
 END:VEVENT
 BEGIN:VEVENT
 UID:0a98100098cbfe1686562b48@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261217T160000
 DTEND;TZID=America/New_York:20261217T200000
 SUMMARY:Holidays at the Zoo
@@ -466,7 +539,7 @@ URL:https://kiddingaroundgreenville.com/events/holidays-at-the-zoo-4
 END:VEVENT
 BEGIN:VEVENT
 UID:1ad626cb4bf8878e033e276a@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261218T100000
 DTEND;TZID=America/New_York:20261218T110000
 SUMMARY:[2+] TCMU Tots
@@ -480,7 +553,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:aade05e92f0bb5f13bb95eb9@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261218T113000
 DTEND;TZID=America/New_York:20261218T120000
 SUMMARY:Story Time & More
@@ -494,7 +567,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:a32abcfaff78538280d34d3a@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261218T160000
 DTEND;TZID=America/New_York:20261218T200000
 SUMMARY:Holidays at the Zoo
@@ -518,7 +591,7 @@ URL:https://kiddingaroundgreenville.com/events/holidays-at-the-zoo-6
 END:VEVENT
 BEGIN:VEVENT
 UID:94a3fea7b08a9f4b06e750d2@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T110000
 SUMMARY:[2+] Saturday Toddler Time!
@@ -537,7 +610,7 @@ URL:https://upcountryhistory.org/event/saturday-toddler-time-24/
 END:VEVENT
 BEGIN:VEVENT
 UID:838be62372880fecdc63d832@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T110000
 SUMMARY:[2+] TCMU Tots
@@ -551,7 +624,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:0ff2b1b3629d6a74ed2b2646@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261219T113000
 DTEND;TZID=America/New_York:20261219T120000
 SUMMARY:Story Time & More
@@ -565,7 +638,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:693a566c1b7421b7a0b30817@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261220T130000
 DTEND;TZID=America/New_York:20261220T160000
 SUMMARY:Family Fun Day
@@ -585,7 +658,7 @@ URL:https://upcountryhistory.org/event/family-fun-day-44/
 END:VEVENT
 BEGIN:VEVENT
 UID:38d7876ce5cab6736fb90e60@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261221T100000
 DTEND;TZID=America/New_York:20261221T110000
 SUMMARY:[2+] TCMU Tots
@@ -599,7 +672,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:f07bf35fd13fc88c8994deb2@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261221T113000
 DTEND;TZID=America/New_York:20261221T120000
 SUMMARY:Story Time & More
@@ -613,7 +686,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:b20d1141b19293bb0f0f4e39@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T110000
 SUMMARY:[2+] TCMU Tots
@@ -627,7 +700,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-22/
 END:VEVENT
 BEGIN:VEVENT
 UID:3b2dced382324a31a0374d0e@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261222T113000
 DTEND;TZID=America/New_York:20261222T120000
 SUMMARY:Story Time & More
@@ -641,7 +714,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-22/
 END:VEVENT
 BEGIN:VEVENT
 UID:b4611821408fab2c3b708749@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261223T100000
 DTEND;TZID=America/New_York:20261223T110000
 SUMMARY:[2+] TCMU Tots
@@ -655,7 +728,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:5c8ca0ccadeea3344b3a3a8a@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261223T113000
 DTEND;TZID=America/New_York:20261223T120000
 SUMMARY:Story Time & More
@@ -669,7 +742,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:cc4650ec8b739cef4fa0c1b8@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T110000
 SUMMARY:[2+] TCMU Tots
@@ -683,7 +756,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:7dd2fb0d7e0154a337de00c2@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261226T113000
 DTEND;TZID=America/New_York:20261226T120000
 SUMMARY:Story Time & More
@@ -697,7 +770,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:c453591450f375fb5e6e2652@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261229T100000
 DTEND;TZID=America/New_York:20261229T110000
 SUMMARY:[2+] TCMU Tots
@@ -711,7 +784,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:24212915b2173dcc384732ea@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261229T113000
 DTEND;TZID=America/New_York:20261229T120000
 SUMMARY:Story Time & More
@@ -725,7 +798,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:1d6afd3c02b71b1a5ebe9b0e@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T110000
 SUMMARY:[2+] TCMU Tots
@@ -739,7 +812,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2026-12-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:5c1c3587f19b2496f9e88cf8@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20261230T113000
 DTEND;TZID=America/New_York:20261230T120000
 SUMMARY:Story Time & More
@@ -753,7 +826,7 @@ URL:https://tcmupstate.org/event/story-time-more-174/2026-12-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:00307e6c25dc3802b748a7c0@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20270104T100000
 DTEND;TZID=America/New_York:20270104T110000
 SUMMARY:[2+] TCMU Tots
@@ -767,7 +840,7 @@ URL:https://tcmupstate.org/event/tcmu-tots-16/2027-01-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:f6f9ee8014d599a80f15392f@greenville-kid-calendar
-DTSTAMP:20261206T184300Z
+DTSTAMP:20261207T234839Z
 DTSTART;TZID=America/New_York:20270104T113000
 DTEND;TZID=America/New_York:20270104T120000
 SUMMARY:Story Time & More
