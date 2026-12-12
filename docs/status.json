@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T22:23:22.373860-05:00",
-  "window_start": "2026-12-10",
-  "window_end": "2027-01-24",
-  "event_count": 50,
+  "generated_at": "2026-12-11T22:20:38.377457-05:00",
+  "window_start": "2026-12-11",
+  "window_end": "2027-01-25",
+  "event_count": 44,
   "source_counts": {
     "library": 0,
-    "tcmu": 30,
+    "tcmu": 28,
     "upcountry_history_museum": 2,
-    "city_of_greenville": 6,
+    "city_of_greenville": 0,
     "littles_weekly_supplemental": 1,
     "greenville_county_museum_of_art": 0,
     "kidding_around_supplemental": 13,
@@ -18,6 +18,16 @@
     "hughes_main_supplemental": 0
   },
   "warnings": [
+    "Library fetch failed (bouncing-babies): HTTP Error 404: Not Found",
+    "Library fetch failed (baby-crafts): HTTP Error 404: Not Found",
+    "Library fetch failed (stay-and-play): HTTP Error 404: Not Found",
+    "Library fetch failed (toddler-tales): HTTP Error 404: Not Found",
+    "Library fetch failed (musical-jamboree): HTTP Error 404: Not Found",
+    "Library fetch failed (science-station-jr): HTTP Error 404: Not Found",
+    "Library fetch failed (preschool-picassos): HTTP Error 404: Not Found",
+    "Library fetch failed (story-time): HTTP Error 404: Not Found",
+    "Library fetch failed (bilingual-story-time): HTTP Error 404: Not Found",
+    "City of Greenville calendar fetch failed: guest calendar token was not present",
     "Greenville County Museum of Art fetch failed: <urlopen error [Errno 104] Connection reset by peer>",
     "Kidding Around record fetch failed (https://kiddingaroundgreenville.com/events/locations): HTTP Error 404: Not Found"
   ]
