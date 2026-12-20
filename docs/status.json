@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-19T10:27:27.039547-05:00",
-  "window_start": "2026-12-19",
-  "window_end": "2027-02-02",
-  "event_count": 62,
+  "generated_at": "2026-12-20T10:40:44.333534-05:00",
+  "window_start": "2026-12-20",
+  "window_end": "2027-02-03",
+  "event_count": 65,
   "source_counts": {
     "library": 0,
     "tcmu": 60,
-    "upcountry_history_museum": 2,
+    "upcountry_history_museum": 1,
     "city_of_greenville": 0,
     "littles_weekly_supplemental": 0,
     "greenville_county_museum_of_art": 0,
-    "kidding_around_supplemental": 0,
-    "m_judson": 0,
-    "greenville_zoo": 0,
-    "sc_children_theatre": 0,
+    "kidding_around_supplemental": 5,
+    "m_judson": 2,
+    "greenville_zoo": 1,
+    "sc_children_theatre": 2,
     "downtown_greenville": 0,
     "hughes_main_supplemental": 0
   },
   "warnings": [
     "City of Greenville calendar fetch failed: guest calendar token was not present",
     "Greenville County Museum of Art fetch failed: <urlopen error [Errno 104] Connection reset by peer>",
-    "Kidding Around toddler listing fetch failed: HTTP Error 403: Forbidden"
+    "Kidding Around record fetch failed (https://kiddingaroundgreenville.com/events/locations): HTTP Error 404: Not Found"
   ]
 }
