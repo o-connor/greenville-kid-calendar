@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T12:13:41.422897-05:00",
-  "window_start": "2026-12-25",
-  "window_end": "2027-02-08",
+  "generated_at": "2026-12-26T11:20:01.524470-05:00",
+  "window_start": "2026-12-26",
+  "window_end": "2027-02-09",
   "event_count": 66,
   "source_counts": {
     "library": 0,
-    "tcmu": 57,
+    "tcmu": 59,
     "upcountry_history_museum": 1,
     "city_of_greenville": 0,
-    "littles_weekly_supplemental": 4,
+    "littles_weekly_supplemental": 3,
     "greenville_county_museum_of_art": 0,
-    "kidding_around_supplemental": 5,
-    "m_judson": 1,
+    "kidding_around_supplemental": 4,
+    "m_judson": 0,
     "greenville_zoo": 1,
     "sc_children_theatre": 3,
     "downtown_greenville": 0,
@@ -19,7 +19,6 @@
   },
   "warnings": [
     "City of Greenville calendar fetch failed: guest calendar token was not present",
-    "Greenville County Museum of Art fetch failed: <urlopen error timed out>",
-    "Kidding Around record fetch failed (https://kiddingaroundgreenville.com/events/locations): HTTP Error 404: Not Found"
+    "Greenville County Museum of Art fetch failed: <urlopen error [Errno 104] Connection reset by peer>"
   ]
 }
